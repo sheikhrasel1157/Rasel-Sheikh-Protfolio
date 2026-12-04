@@ -1,32 +1,77 @@
-# Rasel Sheikh – Portfolio
+<div align="center">
 
-A modern, minimalist portfolio and research showcase engineered with React, TypeScript, Tailwind CSS, Framer Motion, and Supabase.
+# Rasel Sheikh
 
-## Features
-- **Editorial Design System**: Custom typography with Bricolage Grotesque & JetBrains Mono, ivory/cream/olive/lime color palette.
-- **Micro-interactions**: Smooth spring reveal animations, sticky magnetic pill navigation, scroll progress bar, and interactive cards.
-- **Dynamic Content**:
-  - Hero with rotating decorative badge and availability status
-  - Projects with live links and tech stacks
-  - Research & Publications with paper links and status tags
-  - Interactive Skills matrix with category highlighting
-  - Education & Work Experience timeline
-  - Verified Certificates and Credentials showcase
-  - Direct contact links and social profiles
-- **Admin Dashboard** (`/admin`):
-  - Protected CMS with Supabase Auth (and local demo mode fallback)
-  - Full CRUD for projects, research, publications, skills, timeline, certificates, profiles, and social links
-  - Media file upload support with public storage URLs
-  - Publish / Draft toggles and ordering
+### Software QA Engineer & Frontend Developer
 
-## Supabase Setup
-1. Copy `.env.example` to `.env` and fill in your `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`.
-2. Run the SQL script in `supabase/schema.sql` inside your Supabase project's SQL Editor.
-3. In **Authentication > Users**, create an admin user with your email and password.
-4. Grant that user admin access by running:
-   ```sql
-   insert into admin_profiles (id) values ('<USER_UUID_FROM_AUTH_USERS>');
-   ```
-5. Run the dev server:
-   - Public site: `/`
-   - Admin CMS: `/admin/login` (or `/admin`)
+**Building clean interfaces · Testing with purpose · Learning in public**
+
+[![Live Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-Visit_Site-4f6f52?style=for-the-badge)](YOUR_LIVE_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![Email](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sheikhrasel1157@gmail.com)
+
+</div>
+
+---
+
+## 👋 About This Project
+
+This repository holds my **personal portfolio website** — a living showcase of my work, research, and skills. It's more than a resume; it's a space where I document what I build, what I test, and what I learn.
+
+Built with modern tools, designed with a minimal editorial aesthetic, and powered by a fully self-serve CMS so I can update content without touching code.
+
+---
+
+## ✨ What Makes It Different
+
+Most portfolios are static pages. This one is a **small content system**:
+
+- 🎨 **Editorial Design System** — Custom typography (Bricolage Grotesque + JetBrains Mono) with a deliberate ivory / olive / lime palette. No generic templates.
+- 🎞️ **Micro-interactions Everywhere** — Spring-based reveals, magnetic navigation pills, scroll progress, and tactile hover states.
+- 🛠️ **Full Admin CMS at `/admin`** — Supabase-backed with authentication. Create, edit, publish, or draft **projects, research papers, publications, skills, certificates, timelines, and social links** — all from a protected dashboard.
+- 📤 **Media Uploads** — Attach images and files directly from the dashboard to Supabase Storage.
+- 🔒 **Safe by Default** — Falls back to local demo mode if Supabase isn't configured, so anyone can explore the CMS without credentials.
+- 📱 **Fully Responsive** — From mobile to widescreen, with scroll-aware navigation.
+
+---
+
+## 📸 Preview
+
+> _Add a screenshot or short GIF here — recruiters and visitors decide in 5 seconds._
+
+<!-- 
+![Portfolio Preview](./public/rasel_sheikh.png)
+-->
+
+---
+
+## 🧰 Tech Stack
+
+| Layer | Tools |
+|-------|-------|
+| **Framework** | React 19, TypeScript, Vite |
+| **Styling** | Tailwind CSS v4, custom design tokens |
+| **Motion** | Framer Motion |
+| **Icons** | Lucide React |
+| **Backend / Auth** | Supabase (Postgres, Auth, Storage) |
+| **Routing** | React Router v7 |
+| **AI Integration** | Google Gemini API |
+
+---
+
+## 🚀 Run Locally
+
+```bash
+# 1. Clone the repo
+git clone https://github.com/sheikhrasel1157/Rasel-Sheikh-Protfolio.git
+cd Rasel-Sheikh-Protfolio
+
+# 2. Install dependencies
+bun install     # or: npm install
+
+# 3. Configure environment
+cp .env.example .env
+# → add your VITE_SUPABASE_URL, VITE_SUPABASE_ANON_KEY, and GEMINI_API_KEY
+
+# 4. Start dev server
+bun run dev     # or: npm run dev
